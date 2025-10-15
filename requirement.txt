@@ -1,0 +1,12 @@
+# Create virtual environment
+python -m venv math_grader_env
+source math_grader_env/bin/activate  # Linux/Mac
+# math_grader_env\Scripts\activate  # Windows
+
+# Install core dependencies
+pip install torch torchvision transformers
+pip install opencv-python pillow numpy pandas
+pip install sympy matplotlib seaborn
+pip install fastapi uvicorn streamlit
+pip install scikit-learn tqdm
+pip install pytest black flake8

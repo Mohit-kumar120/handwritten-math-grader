@@ -1,0 +1,19 @@
+{
+  "input_size": [224, 224],
+  "input_channels": 1,
+  "cnn_channels": [64, 128, 256, 512],
+  "transformer": {
+    "dim_model": 768,
+    "num_heads": 8,
+    "num_layers": 6,
+    "max_seq_length": 256
+  },
+  "vocab_size": 512,
+  "special_tokens": {
+    "start_token": 509,
+    "end_token": 510,
+    "pad_token": 511
+  },
+  "dropout_rate": 0.1,
+  "activation": "relu"
+}
